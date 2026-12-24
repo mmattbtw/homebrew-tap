@@ -1,12 +1,13 @@
 cask "octavo" do
-  version "1.6.1"
-  sha256 "4e75b51303b30ebedd9f4ff4c0f4685b0ff08e6fa01ccc51146bfc9861ca767b"
+  version "1.7"
+  sha256 "1ba2dfefd681bf081da7d62a64e411ae158e44bdb80d89bef826875e4ff33d53"
 
   url "https://octavo.ink/releases/Octavo-#{version}.dmg"
   name "Octavo"
   desc "Markdown notebook for AT Protocol"
   homepage "https://octavo.ink/"
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "Octavo.app"

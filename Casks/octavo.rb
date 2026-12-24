@@ -1,6 +1,6 @@
 cask "octavo" do
-  version "1.5.1"
-  sha256 "79f61ac62ca893a8abdc9449f425fad45254e114530822d4e161f96dda27ad46"
+  version "1.6"
+  sha256 "12ac6b6318dc30a824f33fee128786f3088eb21e08d50011e7c0ae9b038bed15"
 
   url "https://octavo.ink/releases/Octavo-#{version}.dmg"
   name "Octavo"
